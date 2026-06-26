@@ -6,9 +6,7 @@
     "orientation": "portrait",
 
     "icon": "./assets/images/ecomm-vault.png",
-
     "scheme": "ecomvault",
-
     "userInterfaceStyle": "automatic",
 
     "ios": {
@@ -19,12 +17,10 @@
 
     "android": {
       "package": "com.souhail.ecomvault",
-
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/ecomm-vault.png",
-        "backgroundColor": "#E6F4FE"
+        "backgroundColor": "#FFFFFF"
       },
-
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false
     },
@@ -39,7 +35,7 @@
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#208AEF",
+          "backgroundColor": "#000000",
           "image": "./assets/images/ecomm-vault.png",
           "resizeMode": "contain"
         }
@@ -49,6 +45,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "22ee196b-2602-4086-adcf-dc0dbd3e1249"
+      }
     }
   }
 }
