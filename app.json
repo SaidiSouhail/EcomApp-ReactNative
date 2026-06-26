@@ -1,41 +1,51 @@
 {
   "expo": {
-    "name": "Ecom-AppNative",
-    "slug": "Ecom-AppNative",
+    "name": "Ecom Vault",
+    "slug": "ecom-vault",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
-    "scheme": "ecomappnative",
+
+    "icon": "./assets/images/ecomm-vault.png",
+
+    "scheme": "ecomvault",
+
     "userInterfaceStyle": "automatic",
+
     "ios": {
-      "icon": "./assets/expo.icon"
+      "supportsTablet": true,
+      "bundleIdentifier": "com.souhail.ecomvault",
+      "icon": "./assets/images/ecomm-vault.png"
     },
+
     "android": {
+      "package": "com.souhail.ecomvault",
+
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/images/android-icon-foreground.png",
-        "backgroundImage": "./assets/images/android-icon-background.png",
-        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+        "foregroundImage": "./assets/images/ecomm-vault.png",
+        "backgroundColor": "#E6F4FE"
       },
+
+      "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false
     },
+
     "web": {
       "output": "static",
-      "favicon": "./assets/images/favicon.png"
+      "favicon": "./assets/images/ecomm-vault.png"
     },
+
     "plugins": [
       "expo-router",
       [
         "expo-splash-screen",
         {
           "backgroundColor": "#208AEF",
-          "android": {
-            "image": "./assets/images/splash-icon.png",
-            "imageWidth": 76
-          }
+          "image": "./assets/images/ecomm-vault.png",
+          "resizeMode": "contain"
         }
       ]
     ],
+
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true

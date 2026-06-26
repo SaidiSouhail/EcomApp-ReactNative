@@ -1,0 +1,103 @@
+export const products = [
+  {
+    id: "1",
+    name: "Luffy Hoodie - Black",
+    price: 30,
+    category: "Anime",
+    description: "Luffy hoodie black edition.",
+    image: require("../../assets/images/hoodluff2.webp"),
+  },
+  {
+    id: "2",
+    name: "Luffy Hoodie - White",
+    price: 40,
+    category: "Anime",
+    description: "Luffy hoodie White edition.",
+    image: require("../../assets/images/hoodluff.webp"),
+  },
+  {
+    id: "3",
+    name: "Nike Sneakers - Blue",
+    price: 60,
+    category: "Shoes",
+    description: "Nike Sneakers Blue edition.",
+    image: require("../../assets/images/bluenike.webp"),
+  },
+
+  {
+    id: "4",
+    name: "Nike Sneakers - Black",
+    price: 65,
+    category: "Shoes",
+    description: "Nike Sneakers Black edition.",
+    image: require("../../assets/images/nikeblack.webp"),
+  },
+  {
+    id: "5",
+    name: "Nike Air Sneakers - Black",
+    price: 70,
+    category: "Shoes",
+    description: "Nike Air Sneakers Black edition.",
+    image: require("../../assets/images/nikeblackpng.png"),
+  },
+
+  {
+    id: "6",
+    name: "Naruto Hoodie - White",
+    price: 35,
+    category: "Anime",
+    description: "Naruto White hoodie style.",
+    image: require("../../assets/images/narutohood.webp"),
+  },
+  {
+    id: "7",
+    name: "Naruto Hoodie - Black",
+    price: 40,
+    category: "Anime",
+    description: "Naruto black hoodie style.",
+    image: require("../../assets/images/narutohood2.webp"),
+  },
+
+  {
+    id: "8",
+    name: "Luxury Watch - Gold Style",
+    price: 80,
+    category: "Accessories",
+    description: "Premium gold-style luxury watch.",
+    image: require("../../assets/images/watchimg.png"),
+  },
+  {
+    id: "9",
+    name: "Luxury Watch - White",
+    price: 85,
+    category: "Accessories",
+    description: "White premium watch.",
+    image: require("../../assets/images/watchimg2.webp"),
+  },
+
+  {
+    id: "10",
+    name: "Street Hoodie - Black",
+    price: 30,
+    category: "Streetwear",
+    description: "Black street hoodie.",
+    image: require("../../assets/images/hoodimg.png"),
+  },
+  {
+    id: "11",
+    name: "Street Hoodie - Red",
+    price: 35,
+    category: "Streetwear",
+    description: "Red street hoodie.",
+    image: require("../../assets/images/hoodimg2.webp"),
+  },
+
+  {
+    id: "12",
+    name: "Cargo Pants - Green Style",
+    price: 50,
+    category: "Streetwear",
+    description: "Green cargo pants style.",
+    image: require("../../assets/images/cargoimg.png"),
+  },
+];
